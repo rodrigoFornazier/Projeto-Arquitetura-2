@@ -48,5 +48,9 @@
         "stdexcept": "cpp",
         "streambuf": "cpp",
         "typeinfo": "cpp"
+    },
+    "sonarlint.connectedMode.project": {
+        "connectionId": "rodrigofornazier",
+        "projectKey": "rodrigoFornazier_Projeto-Arquitetura-2"
     }
 }
